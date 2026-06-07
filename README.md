@@ -19,12 +19,12 @@ This script uses a paired reference image (no beaker) and distorted image (with 
 ### Distortion Heatmap
 The heatmap shows the magnitude of pixel shift (in pixels) at each point across the beaker. The central region of the beaker produces the highest distortion (~100px shift), visible as the red/warm cluster.
 
-![Distortion Heatmap](images/heatmap.png)
+![Distortion Heatmap](Images/heatmap.png)
 
 ### Vertical Correction Curve
 The correction curve plots the vertical pixel shift against measured Y-position, fitted with a 2nd-degree polynomial. This model is used to convert any measured pixel height back to its true physical height.
 
-![Correction Curve](images/correction_curve.png)
+![Correction Curve](Images/correction_curve.png)
 
 From the example calibration run, the correction equation was:
 
